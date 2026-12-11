@@ -1,0 +1,52 @@
+{
+  "upstream": "https://www.kaggle.com/code/goodpjw2008/qcc-past-the-one-norm-kink-lb-33-63200",
+  "manifest": "https://www.kaggle.com/datasets/manwithacat/vqcc-apache-public-circuits",
+  "local_changes": "Recompiled chemistry loader gates. Public fusion and DQI circuits and chemistry parameters retained.",
+  "components": [
+    {
+      "track": "invsqrt",
+      "original_sha256": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1",
+      "credits": [
+        {
+          "core_author": "Ertuğrul Özer (conditional-block resynthesis on goodpjw2008's 4c903fac); goodpjw2008 (guarded-block phase repayment on Shieh's c04bf1d0); Elias T.-H. Shieh (deferred phase repair on maoxin123's c52e0b94); maoxin123 (36-qubit c52e0b94); Syed Asad Ali (original inverse-square-root generator line, Apache 2.0); Danish Ali / team ThemBones (family-C design); Rithvik Redrouthu (37-qubit layout d2148a7c); varianceofx and evgendvorkin (T-gate phase folds)",
+          "author": "Ertuğrul Özer",
+          "source_notebook_url": "https://www.kaggle.com/code/ozertuu/google-quantum-ai-vqcc-33-62172-sota-apex",
+          "core_design": "goodpjw2008's 4c903fac with one measurement-conditioned block resynthesised: our diff finds a single changed component (ops 24,049-24,257 -> 24,049-24,203, 208 -> 154 ops), 8 -> 6 conditional Toffolis, static 1,764 -> 1,762; executed 4.62 -> 4.12 Toffolis a shot on that block",
+          "licence": "Apache-2.0",
+          "licence_evidence": "https://www.kaggle.com/code/ozertuu/google-quantum-ai-vqcc-33-62172-sota-apex: notebook public; page footer read 2026-12-02: released under the Apache 2.0 open source license (confirmed per notebook by the owner flag)",
+          "change_summary": "60,127.79 (local official verifier, default salt), 36 qubits; -0.030% vs 4c903fac9442 (60,145.77)"
+        }
+      ]
+    },
+    {
+      "track": "dqi",
+      "original_sha256": "d856de9bbe021afad4a9f86698dc5966fcc1d2de575bd5933ee51a8bf1222f01",
+      "credits": [
+        {
+          "core_author": "The Loose Goose / konradbhopenottaken (6f292c66cf0b: additive-FFT classical selector, three extra anchors); Tony Li / Entangled Team (decoder 4b572141); goodpjw2008 (0af13d330e75), evgendvorkin and ozertuu (public gate rewrites); Syed Asad Ali (original decoder generator line, Apache 2.0); ABHIRUP DAS (republication)",
+          "author": "ABHIRUP DAS",
+          "source_notebook_url": "https://www.kaggle.com/code/abhirupdas10/33-62524-lb-vqcc",
+          "core_design": "byte variant of goodpjw2008's 0af13d330e75 (a 6f292c66cf0b relative with the same 318,962 static Toffolis): 12 small sites differ (nine 3-Toffoli and three 15-Toffoli patches with equal counts), +252 operations and +45 HMRs; same 900 qubits; notebook text not read",
+          "licence": "Apache-2.0",
+          "licence_evidence": "https://www.kaggle.com/code/abhirupdas10/33-62524-lb-vqcc: notebook public; page footer read 2026-12-08: released under the Apache 2.0 open source license (confirmed per notebook by the owner flag)",
+          "change_summary": "900 qubits; zero-failure cost 305,024,757,389, +0.000115% vs 6f292c66cf0b (within REL_TIE); the default-salt local official verifier run had failed shots (307,617,949,593)"
+        }
+      ]
+    },
+    {
+      "track": "chemistry",
+      "original_sha256": "29874860b2c1f10fdc15852c5be38464c5ee863e0f0c884b8b7929bfa7cc95f1",
+      "credits": [
+        {
+          "core_author": "goodpjw2008 (weight refit, v12) on maoxin123's 8ab213a7a8ea word table and loaders; Kaliden Aiarys's 13f77f614a80 refit released earlier on the same table",
+          "author": "goodpjw2008",
+          "source_notebook_url": "https://www.kaggle.com/code/goodpjw2008/qcc-past-the-one-norm-kink-lb-33-63200",
+          "core_design": "weights refit of 8ab213a7a8ea: same table and loaders, no changed components and no change in Toffolis per shot in our diff; lambda_eff 46.862378 (-0.000644); notebook text not read",
+          "licence": "Apache-2.0",
+          "licence_evidence": "https://www.kaggle.com/code/goodpjw2008/qcc-past-the-one-norm-kink-lb-33-63200: notebook public; page footer read 2026-12-10: released under the Apache 2.0 open source license (confirmed per notebook by the owner flag)",
+          "change_summary": "405 qubits; cost 244,111,283.6145 (local official verifier), -0.001% vs 13f77f614a80; takes the chemistry pick (GM 33.63174 -> 33.63189)"
+        }
+      ]
+    }
+  ]
+}
